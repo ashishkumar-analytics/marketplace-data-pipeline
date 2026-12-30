@@ -1,0 +1,4 @@
+po_no,sku,pending,in_stock,days_left,stock_status,suggestion
+PO-2647,DW-TNK-WHT-XL,30,3,2.4,Under 7 days,stock for only 2.4 days: receive this first
+PO-2635,DW-SHT-BLK-XL,90,8,2.7,Under 7 days,stock for only 2.7 days: receive this first
+PO-2628,DW-HOOD-BLK-S,280,195,49.2,Excess,49 days of stock already: reduce or delay

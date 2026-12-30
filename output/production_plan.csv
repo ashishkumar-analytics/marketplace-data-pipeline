@@ -1,0 +1,49 @@
+priority,sku,style_name,colour,size,season,stock_status,sold_pieces,sold_in_combos,sold_per_day,in_stock,days_left,in_production,days_with_production,target_stock,produce
+1,DW-SHT-BLK-S,Running Shorts,BLK,S,Summer,Out of stock,55,40,1.83,0,0.0,0,0.0,99,99
+2,DW-POLO-NVY-S,Polo T-Shirt,NVY,S,All,Under 7 days,49,0,1.63,7,4.3,0,4.3,74,67
+3,DW-TRK-BLK-S,Track Pants,BLK,S,Winter,Low,86,17,2.87,23,8.0,0,8.0,104,81
+4,DW-POLO-OLV-M,Polo T-Shirt,OLV,M,All,Low,128,0,4.27,47,11.0,0,11.0,192,145
+5,DW-TNK-PNK-L,Tank Top,PNK,L,Summer,Low,58,0,1.93,25,12.9,0,12.9,105,80
+6,DW-TRK-GRY-L,Track Pants,GRY,L,Winter,Healthy,146,0,4.87,83,17.1,0,17.1,176,93
+7,DW-POLO-OLV-L,Polo T-Shirt,OLV,L,All,Healthy,118,0,3.93,70,17.8,0,17.8,177,107
+8,DW-POLO-OLV-XL,Polo T-Shirt,OLV,XL,All,Healthy,77,0,2.57,46,17.9,0,17.9,116,70
+9,DW-TRK-GRY-S,Track Pants,GRY,S,Winter,Healthy,67,0,2.23,44,19.7,0,19.7,81,37
+10,DW-HOOD-BLK-M,Fleece Hoodie,BLK,M,Winter,Healthy,277,37,9.23,187,20.3,0,20.3,333,146
+11,DW-SHT-BLU-L,Running Shorts,BLU,L,Summer,Healthy,94,60,3.13,64,20.4,0,20.4,170,106
+12,DW-POLO-NVY-M,Polo T-Shirt,NVY,M,All,Healthy,99,0,3.3,74,22.4,0,22.4,149,75
+13,DW-HOOD-MRN-L,Fleece Hoodie,MRN,L,Winter,Healthy,254,0,8.47,194,22.9,0,22.9,305,111
+14,DW-SHT-BLK-M,Running Shorts,BLK,M,Summer,Healthy,146,110,4.87,113,23.2,0,23.2,263,150
+15,DW-TRK-BLK-L,Track Pants,BLK,L,Winter,Healthy,196,57,6.53,157,24.0,0,24.0,236,79
+16,DW-TRK-BLK-XL,Track Pants,BLK,XL,Winter,Healthy,133,30,4.43,110,24.8,0,24.8,160,50
+17,DW-TNK-WHT-XL,Tank Top,WHT,XL,Summer,Under 7 days,38,0,1.27,3,2.4,30,26.1,69,36
+18,DW-TSH-BLK-XL,Cotton T-Shirt,BLK,XL,All,Healthy,142,19,4.73,144,30.4,0,30.4,213,69
+19,DW-TSH-WHT-S,Cotton T-Shirt,WHT,S,All,Healthy,96,12,3.2,98,30.6,0,30.6,144,46
+20,DW-HOOD-MRN-XL,Fleece Hoodie,MRN,XL,Winter,Healthy,145,0,4.83,154,31.9,0,31.9,174,20
+21,DW-POLO-NVY-L,Polo T-Shirt,NVY,L,All,Healthy,114,0,3.8,123,32.4,0,32.4,171,48
+22,DW-TRK-GRY-M,Track Pants,GRY,M,Winter,Healthy,142,0,4.73,154,32.5,0,32.5,171,17
+23,DW-SHT-BLK-XL,Running Shorts,BLK,XL,Summer,Under 7 days,89,56,2.97,8,2.7,90,33.0,161,63
+24,DW-SHT-BLK-L,Running Shorts,BLK,L,Summer,Healthy,150,120,5.0,166,33.2,0,33.2,270,104
+25,DW-TNK-PNK-S,Tank Top,PNK,S,Summer,Healthy,33,0,1.1,38,34.5,0,34.5,60,22
+26,DW-TSH-BLK-M,Cotton T-Shirt,BLK,M,All,Low,205,32,6.83,58,8.5,190,36.3,308,60
+27,DW-TNK-WHT-L,Tank Top,WHT,L,Summer,Healthy,44,0,1.47,54,36.8,0,36.8,80,26
+28,DW-TSH-WHT-M,Cotton T-Shirt,WHT,M,All,Healthy,204,32,6.8,271,39.9,0,39.9,306,35
+29,DW-TNK-WHT-M,Tank Top,WHT,M,Summer,Healthy,55,0,1.83,78,42.5,0,42.5,99,21
+30,DW-POLO-OLV-S,Polo T-Shirt,OLV,S,All,Healthy,47,0,1.57,67,42.8,0,42.8,71,4
+,DW-HOOD-BLK-XL,Fleece Hoodie,BLK,XL,Winter,Low,207,30,6.9,68,9.9,580,93.9,249,0
+,DW-TSH-BLK-S,Cotton T-Shirt,BLK,S,All,Low,106,12,3.53,37,10.5,160,55.8,159,0
+,DW-HOOD-MRN-M,Fleece Hoodie,MRN,M,Winter,Healthy,224,0,7.47,250,33.5,250,67.0,269,0
+,DW-TSH-BLK-L,Cotton T-Shirt,BLK,L,All,Healthy,234,31,7.8,279,35.8,470,96.0,351,0
+,DW-SHT-BLU-M,Running Shorts,BLU,M,Summer,Healthy,101,55,3.37,125,37.1,160,84.7,182,0
+,DW-TNK-WHT-S,Tank Top,WHT,S,Summer,Healthy,15,0,0.5,19,38.0,40,118.0,27,0
+,DW-HOOD-BLK-L,Fleece Hoodie,BLK,L,Winter,Healthy,302,57,10.07,392,38.9,0,38.9,363,0
+,DW-TSH-WHT-XL,Cotton T-Shirt,WHT,XL,All,Healthy,135,19,4.5,194,43.1,210,89.8,203,0
+,DW-TRK-GRY-XL,Track Pants,GRY,XL,Winter,Excess,81,0,2.7,122,45.2,0,45.2,98,0
+,DW-HOOD-BLK-S,Fleece Hoodie,BLK,S,Winter,Excess,119,17,3.97,195,49.2,280,119.7,143,0
+,DW-TNK-PNK-XL,Tank Top,PNK,XL,Summer,Excess,42,0,1.4,76,54.3,0,54.3,76,0
+,DW-HOOD-MRN-S,Fleece Hoodie,MRN,S,Winter,Excess,120,0,4.0,222,55.5,0,55.5,144,0
+,DW-SHT-BLU-XL,Running Shorts,BLU,XL,Summer,Excess,44,28,1.47,89,60.7,0,60.7,80,0
+,DW-TNK-PNK-M,Tank Top,PNK,M,Summer,Excess,52,0,1.73,107,61.7,0,61.7,94,0
+,DW-TRK-BLK-M,Track Pants,BLK,M,Winter,Excess,186,37,6.2,449,72.4,0,72.4,224,0
+,DW-SHT-BLU-S,Running Shorts,BLU,S,Summer,Excess,29,20,0.97,76,78.6,0,78.6,53,0
+,DW-POLO-NVY-XL,Polo T-Shirt,NVY,XL,All,Excess,85,0,2.83,237,83.6,0,83.6,128,0
+,DW-TSH-WHT-L,Cotton T-Shirt,WHT,L,All,Excess,200,31,6.67,559,83.8,0,83.8,300,0
