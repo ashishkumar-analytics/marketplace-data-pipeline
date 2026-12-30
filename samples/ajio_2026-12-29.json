@@ -1,0 +1,717 @@
+{
+ "exportedFor": "2026-12-29",
+ "orders": [
+  {
+   "orderNo": "AJ261227627976",
+   "orderDate": "2026/12/27 00:37",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122730003",
+     "sellerSku": "dw-sht-blk-xl",
+     "qty": 2,
+     "lineTotal": 686
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227625462",
+   "orderDate": "2026/12/27 01:21",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Maharashtra"
+   },
+   "items": [
+    {
+     "lineNo": "26122730004",
+     "sellerSku": "dw-tsh-blk-m ",
+     "qty": 1,
+     "lineTotal": 328
+    },
+    {
+     "lineNo": "26122730005",
+     "sellerSku": "dw-trk-gry-s",
+     "qty": 1,
+     "lineTotal": 623
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227124199",
+   "orderDate": "2026/12/27 02:18",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122730011",
+     "sellerSku": "dw-tsh-blk-xl",
+     "qty": 1,
+     "lineTotal": 331
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227925751",
+   "orderDate": "2026/12/27 09:26",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122730015",
+     "sellerSku": "dw-polo-nvy-l ",
+     "qty": 1,
+     "lineTotal": 518
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227576058",
+   "orderDate": "2026/12/27 10:36",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122730007",
+     "sellerSku": "dw-hood-mrn-m",
+     "qty": 1,
+     "lineTotal": 813
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227126599",
+   "orderDate": "2026/12/27 11:35",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Punjab"
+   },
+   "items": [
+    {
+     "lineNo": "26122730002",
+     "sellerSku": "dw-hood-blk-xl ",
+     "qty": 2,
+     "lineTotal": 1804
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227769141",
+   "orderDate": "2026/12/27 11:59",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122730006",
+     "sellerSku": "dw-polo-nvy-l ",
+     "qty": 1,
+     "lineTotal": 508
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227737254",
+   "orderDate": "2026/12/27 12:12",
+   "orderStatus": "Cancelled",
+   "shipTo": {
+    "state": "Maharashtra"
+   },
+   "items": [
+    {
+     "lineNo": "26122730009",
+     "sellerSku": "dw-trk-gry-xl ",
+     "qty": 1,
+     "lineTotal": 597
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227905485",
+   "orderDate": "2026/12/27 14:14",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122730017",
+     "sellerSku": "dw-tsh-blk-m ",
+     "qty": 1,
+     "lineTotal": 314
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227914452",
+   "orderDate": "2026/12/27 15:11",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Punjab"
+   },
+   "items": [
+    {
+     "lineNo": "26122730014",
+     "sellerSku": "dw-hood-blk-xl ",
+     "qty": 1,
+     "lineTotal": 895
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227999430",
+   "orderDate": "2026/12/27 15:17",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122730012",
+     "sellerSku": "dw-tsh-wht-s ",
+     "qty": 1,
+     "lineTotal": 312
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227196308",
+   "orderDate": "2026/12/27 17:47",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Karnataka"
+   },
+   "items": [
+    {
+     "lineNo": "26122730001",
+     "sellerSku": "dw-hood-blk-l ",
+     "qty": 1,
+     "lineTotal": 842
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227470185",
+   "orderDate": "2026/12/27 19:01",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Maharashtra"
+   },
+   "items": [
+    {
+     "lineNo": "26122730008",
+     "sellerSku": "dw-trk-blk-xl",
+     "qty": 1,
+     "lineTotal": 628
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227802037",
+   "orderDate": "2026/12/27 20:15",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Tamil Nadu"
+   },
+   "items": [
+    {
+     "lineNo": "26122730010",
+     "sellerSku": "dw-tsh-blk-s ",
+     "qty": 1,
+     "lineTotal": 310
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227927396",
+   "orderDate": "2026/12/27 23:16",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122730016",
+     "sellerSku": "dw-set-hoodtrk-blk-xl ",
+     "qty": 1,
+     "lineTotal": 1301
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261227997731",
+   "orderDate": "2026/12/27 23:20",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122730013",
+     "sellerSku": "dw-polo-olv-s",
+     "qty": 1,
+     "lineTotal": 544
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228678173",
+   "orderDate": "2026/12/28 00:43",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122830009",
+     "sellerSku": "dw-trk-blk-xl",
+     "qty": 1,
+     "lineTotal": 613
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228837777",
+   "orderDate": "2026/12/28 02:14",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Maharashtra"
+   },
+   "items": [
+    {
+     "lineNo": "26122830008",
+     "sellerSku": "dw-tsh-wht-l",
+     "qty": 1,
+     "lineTotal": 333
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228734691",
+   "orderDate": "2026/12/28 03:33",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Delhi"
+   },
+   "items": [
+    {
+     "lineNo": "26122830015",
+     "sellerSku": "dw-hood-mrn-xl ",
+     "qty": 1,
+     "lineTotal": 832
+    },
+    {
+     "lineNo": "26122830016",
+     "sellerSku": "dw-trk-blk-m ",
+     "qty": 1,
+     "lineTotal": 604
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228661787",
+   "orderDate": "2026/12/28 05:19",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122830001",
+     "sellerSku": "dw-tnk-pnk-m ",
+     "qty": 1,
+     "lineTotal": 257
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228798653",
+   "orderDate": "2026/12/28 06:23",
+   "orderStatus": "Cancelled",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122830002",
+     "sellerSku": "dw-tnk-wht-m ",
+     "qty": 1,
+     "lineTotal": 254
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228668907",
+   "orderDate": "2026/12/28 10:26",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Karnataka"
+   },
+   "items": [
+    {
+     "lineNo": "26122830005",
+     "sellerSku": "dw-hood-blk-m",
+     "qty": 1,
+     "lineTotal": 868
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228180206",
+   "orderDate": "2026/12/28 11:38",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Delhi"
+   },
+   "items": [
+    {
+     "lineNo": "26122830011",
+     "sellerSku": "dw-trk-blk-m ",
+     "qty": 1,
+     "lineTotal": 618
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228751355",
+   "orderDate": "2026/12/28 12:22",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Karnataka"
+   },
+   "items": [
+    {
+     "lineNo": "26122830003",
+     "sellerSku": "dw-polo-nvy-l ",
+     "qty": 1,
+     "lineTotal": 542
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228479792",
+   "orderDate": "2026/12/28 13:34",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Uttar Pradesh"
+   },
+   "items": [
+    {
+     "lineNo": "26122830007",
+     "sellerSku": "dw-trk-blk-l",
+     "qty": 1,
+     "lineTotal": 586
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228733449",
+   "orderDate": "2026/12/28 14:04",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "West Bengal"
+   },
+   "items": [
+    {
+     "lineNo": "26122830013",
+     "sellerSku": "dw-trk-blk-l",
+     "qty": 1,
+     "lineTotal": 595
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228884310",
+   "orderDate": "2026/12/28 18:21",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Karnataka"
+   },
+   "items": [
+    {
+     "lineNo": "26122830014",
+     "sellerSku": "dw-hood-mrn-m",
+     "qty": 1,
+     "lineTotal": 888
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228889144",
+   "orderDate": "2026/12/28 19:34",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Uttar Pradesh"
+   },
+   "items": [
+    {
+     "lineNo": "26122830010",
+     "sellerSku": "dw-hood-mrn-m",
+     "qty": 1,
+     "lineTotal": 896
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228333984",
+   "orderDate": "2026/12/28 19:54",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Maharashtra"
+   },
+   "items": [
+    {
+     "lineNo": "26122830006",
+     "sellerSku": "dw-hood-mrn-m",
+     "qty": 1,
+     "lineTotal": 842
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228722501",
+   "orderDate": "2026/12/28 21:09",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Uttar Pradesh"
+   },
+   "items": [
+    {
+     "lineNo": "26122830004",
+     "sellerSku": "dw-tsh-blk-m ",
+     "qty": 2,
+     "lineTotal": 680
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261228616182",
+   "orderDate": "2026/12/28 23:30",
+   "orderStatus": "Dispatched",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122830012",
+     "sellerSku": "dw-tsh-blk-l",
+     "qty": 1,
+     "lineTotal": 324
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229594210",
+   "orderDate": "2026/12/29 01:07",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122930008",
+     "sellerSku": "dw-sht-blu-xl",
+     "qty": 1,
+     "lineTotal": 357
+    },
+    {
+     "lineNo": "26122930009",
+     "sellerSku": "dw-set-hoodtrk-blk-s",
+     "qty": 1,
+     "lineTotal": 1308
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229204383",
+   "orderDate": "2026/12/29 01:57",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Tamil Nadu"
+   },
+   "items": [
+    {
+     "lineNo": "26122930006",
+     "sellerSku": "dw-tnk-pnk-l",
+     "qty": 1,
+     "lineTotal": 278
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229570236",
+   "orderDate": "2026/12/29 03:36",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Tamil Nadu"
+   },
+   "items": [
+    {
+     "lineNo": "26122930010",
+     "sellerSku": "dw-tsh-blk-l",
+     "qty": 1,
+     "lineTotal": 325
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229465211",
+   "orderDate": "2026/12/29 03:38",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Punjab"
+   },
+   "items": [
+    {
+     "lineNo": "26122930013",
+     "sellerSku": "dw-tsh-wht-l",
+     "qty": 1,
+     "lineTotal": 340
+    },
+    {
+     "lineNo": "26122930014",
+     "sellerSku": "dw-hood-blk-xl ",
+     "qty": 1,
+     "lineTotal": 868
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229130907",
+   "orderDate": "2026/12/29 04:07",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "West Bengal"
+   },
+   "items": [
+    {
+     "lineNo": "26122930003",
+     "sellerSku": "dw-tsh-wht-s ",
+     "qty": 1,
+     "lineTotal": 313
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229921546",
+   "orderDate": "2026/12/29 04:16",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122930002",
+     "sellerSku": "dw-tsh-blk-l",
+     "qty": 1,
+     "lineTotal": 313
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229659968",
+   "orderDate": "2026/12/29 04:17",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Gujarat"
+   },
+   "items": [
+    {
+     "lineNo": "26122930011",
+     "sellerSku": "dw-tsh-wht-l",
+     "qty": 1,
+     "lineTotal": 319
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229268043",
+   "orderDate": "2026/12/29 04:21",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Tamil Nadu"
+   },
+   "items": [
+    {
+     "lineNo": "26122930001",
+     "sellerSku": "dw-sht-blk-m ",
+     "qty": 1,
+     "lineTotal": 343
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229615576",
+   "orderDate": "2026/12/29 05:21",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Punjab"
+   },
+   "items": [
+    {
+     "lineNo": "26122930012",
+     "sellerSku": "dw-hood-mrn-l ",
+     "qty": 2,
+     "lineTotal": 1616
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229716493",
+   "orderDate": "2026/12/29 17:06",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Telangana"
+   },
+   "items": [
+    {
+     "lineNo": "26122930005",
+     "sellerSku": "dw-polo-nvy-xl ",
+     "qty": 1,
+     "lineTotal": 557
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229601842",
+   "orderDate": "2026/12/29 20:48",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Punjab"
+   },
+   "items": [
+    {
+     "lineNo": "26122930004",
+     "sellerSku": "dw-tsh-wht-l",
+     "qty": 1,
+     "lineTotal": 329
+    }
+   ]
+  },
+  {
+   "orderNo": "AJ261229884315",
+   "orderDate": "2026/12/29 20:54",
+   "orderStatus": "New",
+   "shipTo": {
+    "state": "Rajasthan"
+   },
+   "items": [
+    {
+     "lineNo": "26122930007",
+     "sellerSku": "dw-hood-blk-l ",
+     "qty": 1,
+     "lineTotal": 899
+    }
+   ]
+  }
+ ]
+}
