@@ -1,0 +1,24 @@
+# Settings for the production plan. Change a number here and run again.
+
+velocity_days: 30        # average daily sales come from this many days
+cover_days: 45           # stock to aim for, in days. Above this a SKU is Excess
+low_days: 15             # below this a SKU is Low
+critical_days: 7         # below this a SKU is Under 7 days
+
+# Expected change in demand for the next cover period, by season of the style.
+# Heading into spring: summer styles pick up, winter styles slow down.
+season_factor:
+  All: 1.0
+  Summer: 1.2
+  Winter: 0.8
+
+# The two daily files the plan needs besides sales.
+files:
+  Stock:
+    files: "stock_*.csv"
+    table: raw.stock
+    columns: {sku: sku, available: available_qty, damaged: damaged_qty}
+  Production:
+    files: "production_*.csv"
+    table: raw.production_orders
+    columns: {po_no: po_no, sku: sku, issued: issued_qty, received: received_qty, status: status}

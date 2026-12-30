@@ -1,0 +1,116 @@
+# One block per portal. Adding a portal means adding a block here,
+# not writing a new script.
+#
+# amount_is    line = amount already covers all pieces, unit = price of one piece
+# grain        order = one row per order line, day = one row per item per day
+# clock        minutes to add so that every order date is in Indian time
+
+Amazon:
+  files: "amazon_*.txt"
+  reader: tsv
+  grain: order
+  date_format: "%Y-%m-%dT%H:%M:%S+00:00"
+  clock: 330
+  amount_is: line
+  columns:
+    order_id: amazon-order-id
+    line_id: order-item-id
+    order_ts: purchase-date
+    code: sku
+    qty: quantity
+    amount: item-price
+    discount: item-promotion-discount
+    status: order-status
+    state: ship-state
+  statuses:
+    Pending: Pending
+    Unshipped: Pending
+    Shipped: Shipped
+    Cancelled: Cancelled
+  strip_prefixes: ["AZ-", "AZ_"]
+  strip_suffixes: ["-FBA"]
+
+Flipkart:
+  files: "flipkart_*.csv"
+  reader: csv
+  grain: order
+  date_format: "%d-%b-%Y %H:%M"
+  clock: 0
+  amount_is: unit
+  columns:
+    order_id: order_id
+    line_id: order_item_id
+    order_ts: order_date
+    code: sku
+    qty: quantity
+    amount: selling_price_per_item
+    status: order_item_status
+    state: state
+  statuses:
+    APPROVED: Pending
+    READY_TO_DISPATCH: Pending
+    SHIPPED: Shipped
+    DELIVERED: Shipped
+    CANCELLED: Cancelled
+  strip_prefixes: ["SKU:"]
+
+Myntra:
+  files: "myntra_*.csv"
+  reader: csv
+  grain: order
+  date_format: "%Y-%m-%d %H:%M:%S.%f"
+  clock: 0
+  amount_is: line
+  one_row_per_piece: true
+  columns:
+    order_id: order release id
+    line_id: order line id
+    order_ts: created on
+    code: seller sku code
+    amount: final amount
+    status: order status
+    state: state
+  statuses:
+    WP: Pending
+    PK: Pending
+    SH: Shipped
+    C: Shipped
+    F: Cancelled
+
+Ajio:
+  files: "ajio_*.json"
+  reader: json
+  grain: order
+  date_format: "%Y/%m/%d %H:%M"
+  clock: 0
+  amount_is: line
+  records: orders          # orders sit in this list
+  items: items             # and each order holds its own list of items
+  columns:
+    order_id: orderNo
+    line_id: items.lineNo
+    order_ts: orderDate
+    code: items.sellerSku
+    qty: items.qty
+    amount: items.lineTotal
+    status: orderStatus
+    state: shipTo.state
+  statuses:
+    New: Pending
+    Dispatched: Shipped
+    Cancelled: Cancelled
+
+Blinkit:
+  files: "blinkit_*.csv"
+  reader: csv
+  grain: day               # no order IDs: one total per item per day
+  date_format: "%d/%m/%Y"
+  clock: 0
+  amount_is: line
+  columns:
+    order_ts: date
+    code: item_id
+    qty: qty_sold
+    amount: gross_bill_amount
+  statuses:
+    "": Shipped
